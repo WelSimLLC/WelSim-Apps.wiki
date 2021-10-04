@@ -1,5 +1,8 @@
 UnitConverter is a free unit conversion software program for engineers. This tool allows you to convert a large number of engineering units quickly and accurately.
 
+## Download and Install
+The CurveFitter installer is available at [https://welsim.com/unitconverter](https://welsim.com/unitconverter).
+
 ## Minimum Specs
 The minimum supported specs are 
 
