@@ -1,126 +1,93 @@
 ## Read the Beginners Guide First
-This is a more intermediate guide. If you have not read the [Beginners Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Beginners-Guide), do that first.
+This is a more intermediate guide. If you have not read the [Beginners Guide](https://github.com/WelSimLLC/welsim-app/wiki/Beginners-Guide), do that first.
 
 # Install
-To install chia-blockchain, follow [these install instructions](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL) according to your operating system. This software only supports 64 bit operating systems.
+To install WelSim, follow [these install instructions](https://github.com/WelSimLLC/welsim-app/wiki/INSTALL) according to your operating system. This software only supports 64 bit operating systems.
 
-All configuration data is stored in a directory structure at the $CHIA_ROOT environment variable or at ~/.chia/mainnet/. You can find databases, and logs there. Optionally, you can set $CHIA_ROOT to the .chia directory in your home directory with `export CHIA_ROOT=~/.chia` and if you add it to your .bashrc or .zshrc to it will remain set across logouts and reboots. If you set $CHIA_ROOT you will have to migrate configuration items by hand or unset the variable for `chia init` to work with `unset CHIA_ROOT`.
+All configuration data is stored in a directory structure at %APPDATA%/WELSIM/. You can find databases, and logs there. 
 
-If you are using the MacOS or Windows builds, your keys are created during the first run. We recommend saving the mnemonic. You can start plotting a plot file using the Plot tab or the command line. This can take a long time depending on the [size of the plots](https://github.com/Chia-Network/chia-blockchain/wiki/k-sizes)
-(the k variable). To be competitive on mainnet you will probably have to have a few k=32 or larger plots but a k=32 plot currently takes about 10 hours to plot on an [M.2 PCIe NVMe SSD](https://en.wikipedia.org/wiki/M.2) and requires 232 GiB of temporary working space to create a final plot file of 101.3 GiB. Your likelihood of winning a given plot is only driven by the final size of files.
+# Workflow
+Using WELSIM is straightforward. The following gives you the primary workflow steps in starting a finite element analysis project from scratch:
 
-The minimum plot size is k=32. Plots created with Beta 8 and newer version of the chia software will work on mainnet.
+## Create a new project
+Clicking New command from Toolbar or File Menu creates a new simulation project. Several default objects are automatically generated in the tree, and the Graphics window is filled with the 3D modeling interface. The following shows the behaviors of creating a new project:
 
-If you want more peers and better network connectivity, you should also try opening port 8444 on your router so other peers can connect to you. Follow [this](https://bitcoin.org/en/full-node#port-forwarding) guide but using port 8444 instead of 8333. This helps the network be more decentralized. For further details about sync issues and port 8444, visit the [Resolving Sync Issues](https://github.com/Chia-Network/chia-blockchain/wiki/Resolving-Sync-Issues---Port-8444) page.
+* A Material Project and a FEM Project are created simultaneously. The Material Project object holds only Material objects, and the FEM Project object contains all modeling objects that allow users to customize a finite element analysis. Only one Material Project is allowed in the tree, while you can add multiple FEM Projects to conduct multiple simulation studies at one interface.
+* An activated project displays the object name in Bold. You can double-click the project object to activate a FEM Project.
+* Many commands on Toolbar and Menu become available as a FEM project is created.
+* Each object provides a unique context menu, and you can right-click to display the context menu. For example, you can rename an object via the context menu.
+* Each object provides unique options in the Properties View window, which is automatically updated as you select objects.
 
-# Using the Command-line Interface (CLI)
+## Defining materials
+In addition to the default Structural Steel material, you can add new materials and define the properties. A Material object represents a material database. The following gives the behaviors of material definition.
+* You can create a new material object by clicking Add Material command from Toolbar or Material Menu. The Material Project many holds multiple Material objects.
+* A newly created Material object requires you to specify the properties. Double-clicking or right-clicking on the material object, you open the Edit spreadsheet.
+* Two methods are available for you to add material properties in the Edit spreadsheet. The Library tab provides you pre-defined material data to directly import. The Build tab lists all available properties for you to add properties one by one.
 
-Using the CLI with Chia gives you greater and more precise control. For a more details on the commands, read the [CLI Commands Reference](https://github.com/Chia-Network/chia-blockchain/wiki/CLI-Commands-Reference).
+## Importing or creating geometries
+You can add geometry data by importing a CAD file or creating primitive shapes using the commands from Toolbar or Geometry Menu.
 
-## Windows
+* The built-in modeler allows you to create primitive shapes such as Box, Cylinder, Plate, and Line.
+* The supported CAD geometry file formats are: STEP, IGES.
+* The ruler in the Graphics window provides you a reference to estimate the size of geometries.
+* The size of the imported geometry can be adjusted by tuning the Scale property value.
 
-You can learn how to use the Graphical User Interface (GUI) in [Beginners Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Beginners-Guide).
+## Meshing
+You can skip meshing at this moment because the system automatically meshes the domain at solving step if no mesh is generated. However, meshing at this step provides you an insight into the mesh quality and a chance to optimize the mesh. You can click the Mesh commands from the Toolbar or FEM Menu to perform the meshing operations.
 
-You can start with the Command Line Interface (CLI) by checking the commands available in `~\AppData\Local\Chia-Blockchain\app-1.1.5\resources\app.asar.unpacked\daemon\`. Try `.\chia -h` or `.\chia plots -h` for example:
+* The mesh module supports Tet10, Tet4, Tri6, and Tri3 elements. The default type is the linear element, and you can change the element order by modifying the Quadratic property in the Mesh Settings object.
+* For multiple body geometries, you can add a Mesh Method object to make some bodies have different mesh densities to the global mesh density, which is defined by the Mesh Settings object.
+* The Toolbar and FEM Menu provide you with mesh tools, such as Clear Generated Mesh, Examine Mesh.
+* The mesh density can be adjusted by tuning the properties of Mesh Settings, such as Maximum Size, Mesh Density.
 
-1. Open *PowerShell* 
+## Analysis settings
+You can define the analysis settings in the following order:
 
-	On start menu type "powershell" and press the enter key.
+* Set the Physics Type and Analysis Type in the FEM Project object.
+* Determine the Number of Steps, Current Step, and Current End Time properties in the Study object.
+* Determine the analysis settings properties in the Study Settings object.
+* Determine the solver settings properties in the Answers object.
 
-2. Change Directory `cd` 
+### Imposing initial conditions
+For the transient analysis, you can define initial conditions. The available initial conditions are
+* Initial Temperature
 
-	On *PowerShell* type `cd $env:localAPPDATA\Chia-Blockchain\app-1.1.5\resources\app.asar.unpacked\daemon\` and press the enter key.
+### Imposing boundary conditions
+The boundary and body conditions are essential for the conducted analysis. Depending on the Physics Type and Analysis Type, you can insert various condition objects into the tree via the Toolbar or Menu. The following gives the behaviors of the body and boundary conditions.
 
-3. Read Chia help
+* The body and boundary condition value is Step-based.
+* Multiple boundaries and body conditions can be jointly imposed on the geometry.
+* In the condition scoping, you can select multiple entities by pressing Ctrl or Shift key. However, the multiple entities for one property field must be the same type of geometry.
+* Graphics window displays the annotation and highlighted geometry entities if a condition object is valid.
+* Tabular Data and Chart windows can show the condition values over time.
 
-	On *PowerShell* type `.\chia -h` and press the enter key.
+## Solve
+To solve the customized model, you can click the Compute command from the Toolbar or FEM Menu. The behaviors of solving are
 
-For more information you can check these [Windows Tips & Tricks](https://github.com/Chia-Network/chia-blockchain/wiki/Windows-Tips-and-Tricks) and read more about commands in general in [CLI Commands Reference](https://github.com/Chia-Network/chia-blockchain/wiki/CLI-Commands-Reference).
+* You may be required to Save the project before performing a solving process. The system needs to save the input scripts and mesh data for solvers.
+* The Output window displays the solver messages. The promoted message indicates the success or failure of the solving process.
+* You can discontinue the solving process by clicking the Stop Interprocess button in the Output pane.
 
-You can view your logs by opening "\.chia\mainnet\log\debug.log" with a text editor like *notepad* or see it as it runs in *PowerShell* by using Get-Content, `Get-Content ~\.chia\mainnet\log\debug.log -wait`.
+## Displaying results
+Depending on the Physics Type and Analysis Type, you can insert various result objects into the tree via the Toolbar or Menu. The following gives the behaviors of the solution and results.
 
-## MacOS
-There are commands available in `/Applications/Chia.app/Contents/Resources/app.asar.unpacked/daemon` Try `./chia -h` or `./chia plots -h` for example. You can view your debug.log as it runs in from Terminal, `tail -f ~/.chia/mainnet/log/debug.log`.
+* To display the resulting contour, you can select the target result object, and click the Evaluate from the Toolbar or FEM Menu, or double click the object.
+* You can adjust the contour format by right-clicking on the resulting legend.
+* You can clear the result contour by clicking Clear Result, or Clear Calculated Solution commands from the Toolbar or FEM Menu.
 
-A handy trick is to add that directory to your path - `export PATH=/Applications/Chia.app/Contents/Resources/app.asar.unpacked/daemon:$PATH`. To make it persistent add the same line to your .bashrc or .zshrc
+## Completed
+The analysis is completed. You can Save the projects to an external “wsdb” file and close the application.
 
-## Linux
-If you installed Chia with the Linux installer files, your chia executable should be in one of the following locations:
-
-`/usr/lib/chia-blockchain/resources/app.asar.unpacked/daemon/chia`
-
-`/lib/chia-blockchain/resources/app.asar.unpacked/daemon/chia`
-
-If you installed from source (using git), just activate and run `chia` directly. 
+`
+The *.wsdb file and associated folder are the WELSIM database for project data persistence, you can open this project file later, on another computer, and on different operating systems.
+`
 
 
-## Development/source builds
 
-If you've installed via the installers you can skip these steps.
 
-Remember that once you complete your install you **must be in the [Python virtual environment](https://docs.python-guide.org/dev/virtualenvs/)** which you access from the chia-blockchain directory, or the Windows "Chia Blockchain" directory, or your home directory if you opted for a binary install. Enter the virtual environment with the command `.   ./activate`. Both dots are critical and once executed correctly your cli prompt will look something like `(venv) username@machine:~$` with ``(venv)`` prepended. 
 
-Use `deactivate` should you want to exit the venv. If you're not a fan of dots, an equivalent alternative on most platforms is `source venv/bin/activate` and you'll see that method in places in this documentation.
 
-### Migrate or set up configuration files
-```bash
-chia init
-```
 
-### Generate keys
-Create some keys by running the following script if you don't already have keys:
-```bash
-chia keys generate
-```
 
-### Run a full node + farmer + harvester + wallet
-To run a full node on port 8444, and connect to the mainnet, run the following command. Logs are usually at ~/.chia/mainnet/logs/debug.log or ~\.chia\mainnet\logs\debug.log on Windows
 
-```bash
-sh install-gui.sh
-cd chia-blockchain-gui
-npm run electron &
-```
-
-Farmers are entities in the network who use their drive space to try to create
-blocks (like Bitcoin's miners), and earn block rewards. 
-
-You can use the command line tools and change the working directories and output directory for plotting, with the "-t" (temp), "-2" (second temp), and "-d" (destination) arguments to the `chia plots create` command. `-n 2` will create two plots of type k=32 and take about 12 hours on NVMe drives in the example below.
-```bash
-chia plots create -k 32 -n 2
-chia plots check -n 30
-```
-Note that in the dev build the commands are `chia plots create` and `chia plots check`.
-
-# Run a timelord
-
-*Note*
-If you want to run a Timelord on Linux, see [BUILD_TIMELORD.md](https://github.com/Chia-Network/chia-blockchain/blob/main/BUILD_TIMELORD.md). Information on blue boxes coming soon.
-
-Timelords execute sequential verifiable delay functions (proofs of time or VDFs), that get added to
-blocks to make them valid. This requires fast CPUs and a few cores per VDF as well as completing the install steps above and running the following from the chia-blockchain directory:
-```bash
-. ./activate
-sh install-timelord.sh
-chia start timelord &
-```
-# Alternatively run the local simulation
-You can instead run the simulation, which runs all servers and multiple full nodes, locally. Note the the simulation is local only and requires installation of timelords and VDFs. The introducer will only know the local ips of the full nodes, so it cannot broadcast the correct ips to external peers. This should work on MacOS and Linux.
-
-```bash
-chia start simulator
-```
-
-## Tips
-Ubuntu 20.04 LTS or newer, Amazon Linux 2, and CentOS 7.7 or newer are the
-easiest linux install environments.
-
-UPnP is enabled by default to open port 8444 for incoming connections.
-If this causes issues, you can disable it in `config.yaml`. Or you can run this command: `chia configure -upnp false`
-Some routers may require port forwarding, or enabling UPnP
-in the router's configuration.
-
-# RPC Interface
-
-The Node has an RPC Interface with [documentation](https://github.com/Chia-Network/chia-blockchain/wiki/RPC-Interfaces).
 
