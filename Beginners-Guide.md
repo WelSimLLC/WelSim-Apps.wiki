@@ -1,7 +1,7 @@
 # Before You Begin
 **Keep it simple.** Focus on learning what WelSim is and how to make _one_ simulation model. Once you do that, move on to doing more. It's easier to start simple than to do too much and get confused about what went wrong.
 
-# The Basics of Chia to Get You Started
+# The Basics of WelSim to Get You Started
 
 ### WelSim - Short Version
 
@@ -16,35 +16,33 @@ The WelSim software is made up of several parts called processors. Each processo
 * solver- The solver computes the large-scale matrix systems derived from the partial differential equations.
 * post-processor - The post-processor presents the simulation results in multiple ways. If you confirm and verify the results, you obtain solutions.
 
+WelSim also provides several independent engineering apps: [MatEditor](https://welsim.com/mateditor), [CurveFitter](https://welsim.com/curvefitter), [BeamSection](https://welsim.com/beamsection), and [UnitConverter](https://welsim.com/unitconverter).
+
 ## What to do as a beginner
 
-For now, focus on installing the Chia software, setting it up properly, and learn how to make plots. There are two main things to get working:
+For now, focus on installing the WelSim software, setting it up properly, and learn how to run simulations. There are two main things to get working:
 
-* Making sure you are connecting to other nodes (other computers with the blockchain) and syncing with them.
-* Starting making plots and farming.
+* Making sure you have geometry files in STEP format and setting up desired units.
+* Starting import simple geometries, meshing, and imposing boundary conditions.
 
-The simplest way to start with Chia is to [install the Chia software](https://www.chia.net/download/) on the operating system of your choice and run the GUI (Graphical User Interface). The Windows version automatically starts once installed, and the Mac version just needs to be opened from the Applications directory. Once the application is opened, it loads and starts to sync with the rest of the network and blockchain. Depending on your network setup, fully syncing can take over a day. Basically, you are syncing with everyone on the network, downloading the whole blockchain, which includes all transactions ever processed on the network. The Chia blockchain database copy will be stored on your computer. Everyone with Chia installed on their computer also has a copy.
+The simplest way to start with WelSim is to [install the WelSim software](https://welsim.com/download) on the operating system of your choice and run the GUI (Graphical User Interface). The Windows and Linux versions need to be opened from the desktop shortcut or Applications directory. Once the application is opened, you can start a new project or resume an archived project. Depending on your hardware setup and model size, loading geometries or archived projects can take seconds to hours. Generally, opening a common-size model takes less than one minute. 
 
-### The Basics of Farming
+### The Basics of Modeling
 
-Farming just means you have some plots and have the Chia software checking them periodically to see if they win a proof.
+Modeling just means you have analysis goals and have modeling geometries to see if a design meets the engineering requirement or performance expectation. 
 
-**Gigabytes (GB) vs Gibibytes (GiB)**: You are going to see the unit _GiB_ used a lot. Just know that 1 Gibibyte is equal to about 1.07 Gigabytes (GB). Most hard drives are talked about with GB so please keep that in mind.
+Once WelSim is installed, users will use the WelSim application to create models. It is quick and easy to set up models such as defining materials, prepare geometries, impose boundary conditions, etc. The meshing and solving could be computationally expensive, depending on your hardware it can take minutes to hours to create meshes and solve a model. 
 
-Once Chia is installed, users will use the Chia application to create plots. Depending on your hardware it can take 4-12+ hours to create a plot. Each approximately 101 [GiBs](https://simple.wikipedia.org/wiki/Gibibyte) in size (108 GB). The user stores these plots on computer equipment and then farms the created plots for the potential to earn coins. 
+> WelSim does not support CLI (Command-line Interface) yet.
 
-Inside each plot is a large number of pre-formulated calculations stored in large table (spreadsheet) of blocks called (hash) cells. You win potential coins by providing the winning pre-formulated (hash) code to allow the transaction to occur. The winning transaction is very quickly done within 2-3 seconds and the user is compensated with coins to facilitate the transaction. Plots have many (hash) cells inside so if one wins there is still many left that can win. In other words, you do not need to delete a plot if it wins you coins. Plots can keep earning you coins. Plots are estimated to last over 5 years.
+## Evaluating Results 
 
-### The CLI - Command-line Interface
-The [Chia CLI](https://github.com/Chia-Network/chia-blockchain/wiki/CLI-Commands-Reference) is the more advanced way to use Chia. The CLI can do everything the GUI can do and more (like better utilize your hardware to optimize plotting). It is recommended you start with the GUI to understand the basics of Chia before starting to use the CLI. 
+Once you have completed modeling and are evaluating results, you will use multiple built-in methods that WelSim provides to verify the simulation. For example, view the contour on the geometries, maximum and minimum results on the domain, etc.
 
-## Setting Expectations 
-
-Once you have completed plots and are farming, you will see "Time to Win Coin" in the farming tab. Whatever time it shows here is just an estimate. It might take 3 to 4 times longer than the time shown. For example, if it shows 2 days, it might take 5 or 8 days, sometimes even more to earn your first coin or partial coin. This is normal as luck plays a role over the short run. As you add more plots, the “time to win” gets a little more accurate and closer to the estimated time. 
 
 ## How to Get Help
-* Read over the documents in [this Wiki](https://github.com/Chia-Network/chia-blockchain/wiki) first. Most of the information you need is here already.
-* Get support on the [Chia Keybase chat channels](https://keybase.io/team/chia_network.public). #beginner and #support is where you can get help
+* Read over the documents in [this Wiki](https://github.com/WelSimLLC/welsim-apps/wiki) and in [docs.welsim.com](https://docs.welsim.com) first. Most of the information you need is here already.
+* Send an [email](mailto:info@welsim.com) to info@welsim.com to get supports.
 * Submit an issue here on Github
 
 ## The GUI - Graphical User Interface
