@@ -1,20 +1,20 @@
 # Before You Begin
-**Keep it simple.** Focus on learning what Chia is and how to make _one_ plot. Once you do that, move on to doing more. It's easier to start simple than to do too much and get confused about what went wrong.
+**Keep it simple.** Focus on learning what WelSim is and how to make _one_ simulation model. Once you do that, move on to doing more. It's easier to start simple than to do too much and get confused about what went wrong.
 
 # The Basics of Chia to Get You Started
 
-### Chia - Short Version
+### WelSim - Short Version
 
-Chia is a new blockchain technology where your computer creates _plot_ files that you can _farm_ to potentially earn _Chia_ (XCH) coins. 
+WelSim is a fast, affordable, and secure finite element analysis software application that helps engineers and researchers conduct simulation studies and prototype virtual products. 
 
-### Chia - Long Version
+### WelSim- Long Version
 
-Chia is a new type of cryptocurrency that is based on the capacity of pre-stored random-looking data that the user creates and stores in files called _plots_. With Chia a very low resource-intensive process checks plot files for _proof of space and time_. This makes Chia very fast and green. It is an improvement over proof of work blockchains, which rely on fast graphic cards and custom machines doing millions of calculations per second and wasting a lot of electricity. Chia also has many improvements to scripting, scripting environment, cryptography, usability, and scalability, and aims to be a simple, secure, and powerful blockchain. 
+WelSim was born out of a vision to create a general-purpose simulation utility that could successfully enable a wide range of engineering and science communities to conduct simulation studies with more confidence and less cost. WelSim comes with an all-in-one user interface and self-integrated features including pre-processing, solver, and post-processing modules. It is a long-term support product that aims to accurately model engineering problems using finite element and other advanced numerical methods. By taking advantage of modern algorithms and software architecture, WelSim demonstrates excellent computational performance and user experience. WelSim also has many improvements to usability and scalability, and aims to be a simple, secure, and powerful engineering simulation tool. 
 
-The Chia software is made up of several parts called _daemons_. Each daemon does different things. The daemons important to beginners are:
-* node - This syncs your computer with the blockchain
-* farmer - The farmer sends out proof requests to the harvester
-* harvester - The harvester checks your plots to see if they satisfy the proof. If you have the best proof, you win coins.
+The WelSim software is made up of several parts called processors. Each processor does different things. The processors important to beginners are:
+* pre-processor - This prepares your material data, geometries, and meshes.
+* solver- The farmer sends out proof requests to the harvester
+* post-processor - The post-processor presents the simulation results in multiple ways. If you confirm and verify the results, you obtain solutions.
 
 ## What to do as a beginner
 
