@@ -1,30 +1,24 @@
-Home
-Beginners Guide
-Install instructions
-Quick Start Guide
-FAQ - Frequently Asked Questions
-Pooling FAQ
-Pooling User Guide
-Chia Project FAQ
-Plotting Basics
-Plot Sizes (k-sizes)
-CLI Commands Reference
-Windows Tips & Tricks
-How to Check if Everything is Working (or Not)
-SSD Endurance - Info on SSD's and plotting
-Reference Plotting Hardware
-Reference Farming Hardware
-Farming on Many Machines
-Good Security Practices on Many Machines
-Chialisp Documentation (Official)
-Chialisp Notes
-Timelords and Cluster Timelords
-Release Notes
-RPC Interfaces
-Resolve Sync Issues - Port 8444
-
-
-
-
-
-
+* [Home](https://github.com/WelSimLLC/welsim-apps/wiki)
+* [Beginners Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Beginners-Guide)
+* [Install instructions](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL)
+* [Quick Start Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Quick-Start-Guide)
+* [FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/FAQ) - Frequently Asked Questions
+* [Pooling FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-FAQ)
+* [Pooling User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide)
+* [Chia Project FAQ](https://www.chia.net/faq/)
+* [Plotting Basics](https://www.chia.net/2021/02/22/plotting-basics.html)
+* [Plot Sizes (k-sizes)](https://github.com/Chia-Network/chia-blockchain/wiki/k-sizes)
+* [CLI Commands Reference](https://github.com/Chia-Network/chia-blockchain/wiki/CLI-Commands-Reference)
+* [Windows Tips & Tricks](https://github.com/Chia-Network/chia-blockchain/wiki/Windows-Tips-and-Tricks)
+* [How to Check if Everything is Working (or Not)](https://github.com/Chia-Network/chia-blockchain/wiki/How-to-Check-If-Everything-is-Working-(or-Not))
+* [SSD Endurance](https://github.com/Chia-Network/chia-blockchain/wiki/SSD-Endurance) - Info on SSD's and plotting
+* [Reference Plotting Hardware](https://github.com/Chia-Network/chia-blockchain/wiki/Reference-Plotting-Hardware)
+* [Reference Farming Hardware](https://github.com/Chia-Network/chia-blockchain/wiki/Reference-Farming-Hardware)
+* [Farming on Many Machines](https://github.com/Chia-Network/chia-blockchain/wiki/Farming-on-many-machines)
+* [Good Security Practices on Many Machines](https://github.com/Chia-Network/chia-blockchain/wiki/Good-Security-Practices-on-Many-Machines)
+* [Chialisp Documentation (Official)](https://chialisp.com/)
+* [Chialisp Notes](https://github.com/Chia-Network/chia-blockchain/wiki/ChiaLisp/)
+* [Timelords and Cluster Timelords](https://github.com/Chia-Network/chia-blockchain/wiki/Timelords)
+* [Release Notes](https://www.chia.net/releases/)
+* [RPC Interfaces](https://github.com/Chia-Network/chia-blockchain/wiki/RPC-Interfaces)
+* [Resolve Sync Issues - Port 8444](https://github.com/Chia-Network/chia-blockchain/wiki/Resolving-Sync-Issues---Port-8444)
