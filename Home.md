@@ -24,8 +24,8 @@ RPC Interfaces
 Resolve Sync Issues - Port 8444
 
 
----
+
 **node**
 Chia Network - Green money for a digital world.
----
+
 
