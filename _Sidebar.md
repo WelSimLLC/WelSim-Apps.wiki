@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/WelSimLLC/welsim-apps/wiki)
 * Beginners Guide
 * Install instructions
 * Quick Start Guide
