@@ -54,6 +54,7 @@ The WelSim has a tree structure that consists of “objects” that enable you t
 The functional components of the graphical user interface include the following as listed in Table below.
 
 | Window Component |  Component	|
+| --- | ---|
 | Main Menus | This menu includes all application-level actions such as File and About |
 | Standard Toolbar | This toolbar contains commonly used actions such as Mesh and Solve |
 | Graphics Toolbar | This toolbar contains graphics related actions such as Zoom and Selection |
@@ -65,6 +66,8 @@ The functional components of the graphical user interface include the following 
 | Chart Window | This window plots the graphics that is input from the user or output from the solvers. The curves are always consistent with the table data in the Tabular Data window |
 | Context Menu | This menu shows up as the user right-mouse-button clicks on objects, graphics, toolbars, etc. Different entities may show different contexts |
 | Status Bar | This widget shows the message and status on the bottom area of the application interface |
+| --- | --- |
+
 
 ## Main windows in the GUI
 
