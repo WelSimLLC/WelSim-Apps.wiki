@@ -1,4 +1,7 @@
-BeamSection is a free beam cross-section software program for engineers. This tool provides you comprehensive beam property calculations those are often used in engineering simulation and practice.
+BeamSection is a free beam cross-section software program for engineers. This tool provides you comprehensive beam property calculations those are often used in engineering simulation and practice. 
+
+## Download and Install
+The BeamSection installer is available at [https://welsim.com/beamsection](https://welsim.com/beamsection).
 
 ## Minimum Specs
 The minimum supported specs are 
