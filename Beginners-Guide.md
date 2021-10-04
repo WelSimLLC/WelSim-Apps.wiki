@@ -13,7 +13,7 @@ WelSim was born out of a vision to create a general-purpose simulation utility t
 
 The WelSim software is made up of several parts called processors. Each processor does different things. The processors important to beginners are:
 * pre-processor - This prepares your material data, geometries, and meshes.
-* solver- The farmer sends out proof requests to the harvester
+* solver- The solver computes the large-scale matrix systems derived from the partial differential equations.
 * post-processor - The post-processor presents the simulation results in multiple ways. If you confirm and verify the results, you obtain solutions.
 
 ## What to do as a beginner
