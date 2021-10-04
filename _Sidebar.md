@@ -11,5 +11,4 @@
 * [CurveFitter FAQ](https://github.com/WelSimLLC/welsim-apps/wiki/CurveFitter-FAQ)
 * [UnitConverter User Guide](https://github.com/WelSimLLC/welsim-apps/wiki/UnitConverter-User-Guide)
 * [UnitConverter FAQ](https://github.com/WelSimLLC/welsim-apps/wiki/UnitConverter-FAQ)
-* [Release Notes](https://www.chia.net/releases/)
-* [Resolve Sync Issues - Port 8444](https://github.com/Chia-Network/chia-blockchain/wiki/Resolving-Sync-Issues---Port-8444)
+* [Release Notes](https://docs.welsim.com/welsim/release_notes/)
