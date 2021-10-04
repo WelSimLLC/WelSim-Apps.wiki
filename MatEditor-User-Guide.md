@@ -1,5 +1,8 @@
 MatEditor is a free material editor software program for engineers. This tool provides you comprehensive material properties that are often used in engineering simulation and finite element analysis.
 
+## Download and Install
+The MatEditor installer is available at [https://welsim.com/mateditor](https://welsim.com/mateditor).
+
 ## Minimum Specs
 The minimum supported specs are 
 
