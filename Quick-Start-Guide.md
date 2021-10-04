@@ -4,7 +4,10 @@ This is a more intermediate guide. If you have not read the [Beginners Guide](ht
 # Install
 To install WelSim, follow [these install instructions](https://github.com/WelSimLLC/welsim-app/wiki/INSTALL) according to your operating system. This software only supports 64 bit operating systems.
 
-All configuration data is stored in a directory structure at %APPDATA%/WELSIM/. You can find databases, and logs there. 
+All configuration data is stored in a directory structure at %APPDATA%/WELSIM/. You can find databases and logs there. 
+
+# Activation
+Activating the WELSIM application on your computer is straightforward, here are [details](https://welsim.com/activation).
 
 # Features
 ### Geometry modules
