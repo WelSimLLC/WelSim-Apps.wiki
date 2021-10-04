@@ -1,4 +1,4 @@
-MatEditor is a free material editor software program for engineers. This tool provides you comprehensive material properties that are often used in engineering simulation and finite element analysis.
+CurveFitter is a software program for nonlinear curve fitting of analytical functions to experimental data. It provides tools for linear, polynomial, nonlinear, hyperelastic materials, magnetic core loss curve fitting along with validation, and goodness-of-fit tests. The easy-to-use graphical user interface enables you to start fitting projects with no learning curves. You can summarize and present your results with customized fitting reports. There are many time-saving options such as an import-export feature which allows you to quickly input/output massive tabular data from/to external files.
 
 ## Minimum Specs
 The minimum supported specs are 
@@ -9,25 +9,15 @@ The minimum supported specs are
 * Windows OS
 
 ## Supported Material Properties
-* `Basic`: Density, Isotropic Thermal Expansion, Isotropic Instantaneous Thermal Expansion, Orthotropic Thermal Expansion, Orthotropic Instantaneous Thermal Expansion, Constant Damping Coefficient
-* `Linear Elastic`: Isotropic Elasticity, Orthotropic Elasticity, Viscoelastic
-* `Hyperelastic Test Data`: Uniaxial Test Data, Biaxial Test Data, Shear Test Data, Volumetric Test Data, SimpleShear Test Data, Uniaxial Tension Test Data, Uniaxial Compression Test Data
-* `Hyperelastic`: Arruda-Boyce, Blatz-Ko, Gent, Mooney-Rivlin 2, Mooney-Rivlin 3, Mooney-Rivlin 5, Mooney-Rivlin 9, Neo-Hookean, Ogden 1st Order, Ogden 2nd Order, Ogden 3rd Order, Polynomial 1st Order, Polynomial 2nd Order, Polynomial 3rd Order, Yeoh 1st Order, Yeoh 2nd Order, Yeoh 3rd Order
-* `Plasticity`: Bilinear Isotropic Hardening, Multilinear Isotropic Hardening, Bilinear Kinematic Hardening, Multilinear Kinematic Hardening, Anand Viscoplasticity
-* `Creep`: Strain Hardening, Time Hardening, Generalized Exponential, Generalized Graham, Generalized Blackburn, Modified Time Hardening, Modified Strain Hardening, Generalized Garofalo, Exponential Form, Norton, Combined Time Hardening, Rational Polynomial, Generalized Time Hardening
-* `Visco-elastic`: Prony Shear Relaxation, Prony Volumetric Relaxation
-* `Other Mechanical`: Strain Life Parameters, Compressive Ultimate Strength, Compressive Yield Strength, LaRc0304 Constants, Orthotropic Strain Limits, Orthotropic Stress Limits, Puck Constants, Tensile Ultimate Strength, Tensile Yield Strength, Tsai-Wu Constants, Shape Memory Effect, Drucker-Prager Strength Piecewise, Drucker-Prager Strength Linear, Ideal Gas EOS, Crushable Foam, Nonlinear Elastic Model Damage, Plakin Special Hardening, Tensile Pressure Failure, Crack Softening Failure
-* `Thermal`: Enthalpy, Isotropic Thermal Conductivity, Orthotropic Thermal Conductivity, Specific Heat
-* `Electromagnetics`: B-H Curve, Isotropic Relative Permeability, Orthotropic Relative Permeability, Isotropic Resistivity, Orthotropic Resistivity, Isotropic Relative Permittivity, Orthotropic Relative Permittivity, Isotropic Dielectric Loss Tangent, Isotropic Magnetic Loss Tangent, Isotropic Relative Imaginary Permeability, Orthotropic Dielectric Loss Tangent, Orthotropic Magnetic Loss Tangent
+* `Basic curves`: Straight line, Natural logarithm, Exponential, Power, Gaussian
+* `Polynomials`: 2nd-5th order polynomial
+* `Nonlinear curves`: Symmetrical Sigmoidal, Asymmetrical Sigmoidal, Rectangular Hyperbola, Basic Exponential, Half-Life Exponential, Proportional Rate Growth or Decrease
+* `Hyperelastic material model`: Arruda-Boyce, Gent, Mooney-Rivlin 2 3 5 and 9 Parameters, Neo-Hookean, 1st-3rd Order Ogden, 1st-3rd Order Polynomial, 1st-3rd Order Yeoh
+* `Magnetic core loss model`: Electrical Steel, Power Ferrite (Steinmetz)
 
 
-## Pre-defined Materials
-* `General Materials`: Structural Steel, Stainless Steel, Aluminum Alloy, Concrete, Copper Alloy, Gray Cast Iron, Titanium Alloy
-* `Nonlinear Materials`: Aluminum Alloy NL, Concrete NL, Copper Alloy NL, Stainless Steel NL, Structural Steel NL, Titanium Alloy NL
-* `Hyperelastic Materials`: Elastomer Mooney-Rivlin, Elastomer Neo-Hookean, Elastomer Ogden, Elastomer Yeoh, Neoprene Rubber
-* `Thermal Materials`: Brass, Bronze, Copper, Diamond, Ferrite, Nodular Cast Iron, Solder, Teflon, Tungsten, Wood
-* `Electromagnetics Materials`: SS416, Supermendure, TDK-K1, TDK-M33, TDK-N30, TDK-N41, TDK-N45, TDK-N48, TDK-N49, TDK-N87, TDK-N97, TDK-T38, TDK-T66
-* `Other Materials`: Water Liquid, Argon, Ash
-
+## Supported data-input method
+* Manually input data to the tabular data window
+* Import plain text or Excel files, the file format refers to [CurveFitter Documentation](https://docs.welsim.com/curvefitter/curvefit_io/).
 
 
