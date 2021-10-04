@@ -66,7 +66,6 @@ The functional components of the graphical user interface include the following 
 | Chart Window | This window plots the graphics that is input from the user or output from the solvers. The curves are always consistent with the table data in the Tabular Data window |
 | Context Menu | This menu shows up as the user right-mouse-button clicks on objects, graphics, toolbars, etc. Different entities may show different contexts |
 | Status Bar | This widget shows the message and status on the bottom area of the application interface |
-| --- | --- |
 
 
 ## Main windows in the GUI
