@@ -25,7 +25,7 @@ Resolve Sync Issues - Port 8444
 
 
 
-***node***
+***node
 Chia Network - Green money for a digital world.
-
+***
 
