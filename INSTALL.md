@@ -54,11 +54,18 @@ $ ./WelSim19Ubuntu.run
 6. Installation completed
 
 # CentOS/Red Hat/Fedora
-
 We have an [GUI installer](https://https://welsim.com/download) for RH/CentOS 8.0 and Fedora 28 and newer.
+
+Before running WELSIM application on your Linux computer, please ensure that your system is already configured with libraries: _gfortran_, _libGL_, _libGLU_, _libXmu_.
+
+For the Ubuntu distribution, you can run the commands below to install the required dependencies:
 
 ```bash
 $ sudo yum update
 $ sudo yum install gcc-gfortran mesa-libGLU mesa-libGL
 ```
+Note that you may be required to provide the super user's password to complete those commands.
+
+The install process is identical to the [Ubuntu version](https://github.com/WelSimLLC/welsim-app/wiki/INSTALL#ubuntudebian).
+
 
