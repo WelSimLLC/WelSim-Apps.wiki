@@ -6,6 +6,53 @@ To install WelSim, follow [these install instructions](https://github.com/WelSim
 
 All configuration data is stored in a directory structure at %APPDATA%/WELSIM/. You can find databases, and logs there. 
 
+# Features
+### Geometry modules
+* `Imported geometry formats`: STEP, IGES, STL
+* `Built-in geometry generation`: Box, Cylinder, Sphere, Torus, Plane, Line
+* `Boolean operations`: Union, Intersection, Cut
+
+### Supported automatic mesh
+Tet10, Tet4, Tri6, Tri3
+
+### Solid structural analysis
+*   `Types`: static, transient, and modal
+*   `Materials`: isotropic elastic, hyper-elastic, plastic, visco-elastic, and creep
+*   `Deformation types`: small, and finite
+*   `Contact types`: bonded, frictionless, and frictional; small and finite sliding
+*   `Boundary conditions`: constraints, displacement, force, pressure, velocity, acceleration
+*   `Body conditions`: body force, acceleration, standard earth gravity, rotational velocity
+*   `Results`: deformations, stresses, strains, velocity, acceleration
+*   `Probe results`: reaction force (total, x, y, z)
+
+### Shell analysis
+*   `Types`: static structural, modal, static, and transient thermal
+*   `Materials`: isotropic elastic
+*   `Deformation types`: small
+*   `Boundary conditions`: fixed support, fixed rotation, displacement, force, and pressure; temperature, convection, radiation, and heat flux
+*   `Body conditions`: body force, acceleration, standard earth gravity, rotational velocity
+*   `Results`: deformations, rotations, stresses, strains; temperature
+*   `Probe results`: reaction force (total, x, y, z), reaction moment (total, x, y, z)
+
+### Thermal analysis
+*   `Types`: static, transient
+*   `Boundary conditions`: temperature, convection, radiation, and heat flux
+*   `Body condition`: heat flux
+*   `Initial condition`: temperature
+*   `Result`: temperature
+
+### Electromagnetic analysis
+*   `Type`: electrostatic, magnetostatic
+*   `Boundary condition`: ground, voltage, surface charge density, magnetic flux density, surface current density
+*   `Excitation`: point charge, charge density, polarization, current ring, cylindrical magnet
+*   `Result`: voltage, electric field, electric displacement, magnetic potential, magnetic flux density, magnetic field, magnetization, current dnesity, surface current density, surface current potential
+
+### Miscellaneous
+*   `User-defined results`: deformation, rotation, strain, stress, reaction force, reaction moment, etc
+*   `Archive file`: file with suffix "wsdb" and the associated folder (same file name)
+*   `Export result formats`: VTK, Tecplot, Plain Text
+
+
 # Workflow
 Using WELSIM is straightforward. The following gives you the primary workflow steps in starting a finite element analysis project from scratch:
 
