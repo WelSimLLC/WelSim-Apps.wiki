@@ -42,10 +42,24 @@ Once you have completed modeling and are evaluating results, you will use multip
 
 ## How to Get Help
 * Read over the documents in [this Wiki](https://github.com/WelSimLLC/welsim-apps/wiki) and in [docs.welsim.com](https://docs.welsim.com) first. Most of the information you need is here already.
-* Send an [email](mailto:info@welsim.com) to info@welsim.com to get supports.
+* Send an email to info@welsim.com to get supports.
 * Submit an issue here on Github
 
 ## The GUI - Graphical User Interface
+
+WelSim enables you to investigate design alternatives efficiently. You can modify any aspect of analysis or vary parameters, then update the project to the see results of the change in the modeling. A typical modeling process is composed of defining the model, and boundary conditions applied to it, computing for the simulation's response to the conditions, then evaluating the solutions with a variety of tools.
+
+The WelSim has a tree structure that consists of “objects” that enable you to define simulation conditions. By clicking the objects, you activate the associated properties in the property window, and you can use the corresponding command and tools to conduct the simulation study. The following sections describe in detail to use of the WelSim to set up and implement simulation studies.
+
+The functional components of the graphical user interface include the following as listed in Table below.
+
+| Window Component |  Component	|
+| Main Menus | This menu includes all application-level actions such as File and About |
+| Standard Toolbar | This toolbar contains commonly used actions such as Mesh and Solve |
+|  |  |
+|  |  |
+|  |  |
+
 
 ### Full Node Tab in the GUI
 
@@ -142,6 +156,8 @@ Phases:
 #### Notes
 The suggestion is to use an added SSD or NVME storage to create plots and not the primary hard drive (specially for non replaceable NVME like on some Macs or Windows Laptops)
 If for some reason a plot fails to complete- it has to be deleted by deleting all of its temp files. Be careful that you don't delete the temp files of another plot that's being plotted.
+
+> More details about GUI can be found at [docs.welsim.com](https://docs.welsim.com/welsim/users/gui/)
 
 # Glossary
 
