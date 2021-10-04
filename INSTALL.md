@@ -1,6 +1,6 @@
-**Make sure you are downloading Chia software from the _chia.net_ domain. Do not use any other download source.**
+**Make sure you are downloading WelSim software from the _welsim.com_ domain. Do not use any other download source.**
 
-Official installer links can be found on [chia.net/download](https://www.chia.net/download/) and this wiki page.
+Official installer links can be found on [welsim.com/download](https://www.welsim.com/download/) and this wiki page.
 
 ---
 To install the chia-blockchain, follow the instructions according to your operating system.
