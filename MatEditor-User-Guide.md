@@ -8,8 +8,7 @@ The minimum supported specs are
 * C++ redistributable 2015-2019 for Windows
 * Windows OS
 
-## Supported material properties
-
+## Supported Material Properties
 * `Basic`: Density, Isotropic Thermal Expansion, Isotropic Instantaneous Thermal Expansion, Orthotropic Thermal Expansion, Orthotropic Instantaneous Thermal Expansion, Constant Damping Coefficient
 * `Linear Elastic`: Isotropic Elasticity, Orthotropic Elasticity, Viscoelastic
 * `Hyperelastic Test Data`: Uniaxial Test Data, Biaxial Test Data, Shear Test Data, Volumetric Test Data, SimpleShear Test Data, Uniaxial Tension Test Data, Uniaxial Compression Test Data
@@ -22,8 +21,7 @@ The minimum supported specs are
 * `Electromagnetics`: B-H Curve, Isotropic Relative Permeability, Orthotropic Relative Permeability, Isotropic Resistivity, Orthotropic Resistivity, Isotropic Relative Permittivity, Orthotropic Relative Permittivity, Isotropic Dielectric Loss Tangent, Isotropic Magnetic Loss Tangent, Isotropic Relative Imaginary Permeability, Orthotropic Dielectric Loss Tangent, Orthotropic Magnetic Loss Tangent
 
 
-## Materials available in the system library
-
+## Pre-defined Materials
 * `General Materials`: Structural Steel, Stainless Steel, Aluminum Alloy, Concrete, Copper Alloy, Gray Cast Iron, Titanium Alloy
 * `Nonlinear Materials`: Aluminum Alloy NL, Concrete NL, Copper Alloy NL, Stainless Steel NL, Structural Steel NL, Titanium Alloy NL
 * `Hyperelastic Materials`: Elastomer Mooney-Rivlin, Elastomer Neo-Hookean, Elastomer Ogden, Elastomer Yeoh, Neoprene Rubber
